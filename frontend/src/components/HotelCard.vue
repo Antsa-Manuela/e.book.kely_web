@@ -1,0 +1,2 @@
+<!-- src/components/HotelCard.vue -->
+ 
